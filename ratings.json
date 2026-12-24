@@ -1,18 +1,18 @@
 {
   "leetcode": {
     "rating": 1897,
-    "percentile": 4.83,
+    "percentile": 4.85,
     "badge": "Knight",
-    "updated_at": "2026-12-24T06:27:02+00:00"
+    "updated_at": "2026-12-24T18:59:35+00:00"
   },
   "atcoder": {
     "rating": 1204,
     "badge": "4 kyu",
-    "updated_at": "2026-12-24T06:27:02+00:00"
+    "updated_at": "2026-12-24T18:59:35+00:00"
   },
   "codechef": {
     "rating": 1745,
     "stars": 3,
-    "updated_at": "2026-12-24T06:27:02+00:00"
+    "updated_at": "2026-12-24T18:59:35+00:00"
   }
 }
